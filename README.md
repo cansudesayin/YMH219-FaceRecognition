@@ -64,6 +64,17 @@ dotnet run --project FaceRecognition
 
 Kamera kareleri bir `Timer` ile yaklaşık 30 kare/sn okunur. Her karede yüzler algılanır, varsa tanıma yapılır ve sonuç `PictureBox` üzerinde gösterilir. Sınıflar `IDisposable` uygular ve form kapanırken kamera ile OpenCV kaynakları serbest bırakılır.
 
+## Örnek Veri Kümesi
+
+Föyde belirtilen "öğrenci kendi yüzünün farklı örneklerini kullanabilir" seçeneği uygulanmıştır. Tanıma, öğrencinin kendi yüzünden kamerayla toplanan iki etiketle gösterilmiştir:
+
+| Etiket | Açıklama | Örnek sayısı |
+|---|---|---|
+| `cansude` | Gözlüklü | 30 |
+| `cansude2` | Gözlüksüz | 30 |
+
+Örnekler uygulama içinden kaydedilmiş olup yalnızca yerel bilgisayarda tutulur; depoya eklenmemiştir.
+
 ## Ekran Görüntüleri
 
 **Kameradan yüz tanıma: etiket ve güven skoru, kayıtlı iki etiket ve model durumu**
