@@ -8,4 +8,13 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="OpenCvSharp4.Extensions" Version="4.14.0.20261127" />
+    <PackageReference Include="OpenCvSharp4.Windows" Version="4.14.0.20261127" />
+  </ItemGroup>
+	<ItemGroup>
+		<None Update="haarcascade_frontalface_default.xml">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
 </Project>
